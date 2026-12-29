@@ -1,0 +1,19 @@
+{
+ "_comment": "Start pool of the hard-band independent and model-guided searches: number of the cost models' training configurations at each Hamming distance h to -Oz inside the band [51, 64]. The search uses the sorted array np.repeat(h, count), which these counts reproduce exactly.",
+ "counts": {
+  "51": 1503,
+  "52": 1892,
+  "53": 2235,
+  "54": 2548,
+  "55": 2860,
+  "56": 3068,
+  "57": 3108,
+  "58": 3164,
+  "59": 3027,
+  "60": 2866,
+  "61": 2529,
+  "62": 2228,
+  "63": 1876,
+  "64": 1596
+ }
+}

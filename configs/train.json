@@ -1,0 +1,27 @@
+{
+  "_comment": "Clew cost-model training recipe (the released cost models are members 0-4; member m is seed{m}, the paper's cost model f_{m+1}). Read by scripts/train.py, which runs clew/training/train_variant.py (stage1) and clew/training/train_stage2.py (stage2) for the member given with --member; CLI flags override. Paths are relative to the repo root. The labeled data and the training embeddings under data/labels and data/embeddings are not included in this release.",
+  "stage1": {
+    "epochs": 100,
+    "lr": 0.0003,
+    "lr_schedule": "cosine",
+    "seed": 0,
+    "d_model": 128,
+    "layers": 3,
+    "heads": 4,
+    "n_shared_layers": 2,
+    "huber_delta": 1.0,
+    "grad_clip": 1.0,
+    "early_stop_patience": 0
+  },
+  "stage2": {
+    "epochs": 30,
+    "lr": 5e-05
+  },
+  "data": {
+    "labels_dir": "data/labels",
+    "split_manifest": "data/labels/split_manifest_train_val.json",
+    "space": "data/flags/action_space_gcc14.json",
+    "train_embed": "data/embeddings/train_4608.npz",
+    "val_embed": "data/embeddings/val_4608.npz"
+  }
+}

@@ -1,0 +1,15 @@
+Clew
+Copyright 2026 The Clew Authors
+
+This product includes software developed for the paper
+"Clew: Using Predicted Flag Effects to Reduce Code Size" (arXiv preprint).
+If you use Clew or its benchmark in your work, please cite this paper.
+
+The benchmark programs in data/benchmarks/ are third-party software under
+their own licenses; see THIRD_PARTY.md.
+
+The notices of those programs that ask to appear in accompanying
+documentation are reproduced verbatim in THIRD_PARTY.md, section "Notices
+reproduced from the benchmark sources". Among them, the Blowfish
+implementation in data/benchmarks/src/cbench-security-blowfish/ was written
+by Eric Young (Copyright (C) 1995-1997 Eric Young (eay@mincom.oz.au)).

@@ -1,0 +1,57 @@
+{
+  "description": "Benchmark source files that are not part of this repository because their notices grant no permission to redistribute them. scripts/download_benchmark_files.py downloads them from the public repositories below and checks each SHA-256.",
+  "programs": {
+    "llvmts-ms-agrep": {
+      "repository": "https://github.com/llvm/llvm-test-suite",
+      "commit": "3459fcc92182642b087a0c224654e4094fe8cc31",
+      "folder": "MultiSource/Benchmarks/Prolangs-C/agrep",
+      "files": {
+        "README": "02e95dca4adfc8860f039fbd452780cc3ce975c6d6411d401b5a49c7c72eccc9",
+        "agrep.h": "ac7bb2bb3e88a0a2506d4d3f373a12a74034d3976b35262b2b4752d804cb9414",
+        "asearch.c": "b5739c41677b94593ee7bf35914b068ef49e46be716ed1432e8ef6404ae4096d",
+        "asearch1.c": "f756dce9a1e17e141c126a8d89ea2c828a75491fb0996e9af1fadf3f037fe43e",
+        "bitap.c": "93e6e0d98d55875b78a5ce0aa354f8daeea4e4334c3e85262ec572ea72f3d7f8",
+        "checkfile.c": "8c8eb2537b94eb2856fe17ea6a3ddbdda9c364c4feab09c7a3722955b37bd968",
+        "checkfile.h": "144ac3823100723b24bd49fd024aa2f7246a9c91b1a090bbdb29cc2114dc8cd1",
+        "compat.c": "87f3c2e3cf292e95483e6437d2869fe5a507d38661f3167d07a3c7a634f94c3a",
+        "follow.c": "a3160ac62265958e826e2c691a036f0f1199f32e1f135f3efe00c354c3c4da19",
+        "main.c": "410248a362b988a48f9080da7f1f3ea65a3ff8562da8e1ec60766278e8cfb9fe",
+        "maskgen.c": "6b247e1ae87fd83b6f821634028a29eb9f389c0611c26359923d8efa40773db9",
+        "mgrep.c": "8b59d7a230311e9c3380cae0b5f6f7d85e095c8f217016f75fcc6729f0eb0237",
+        "parse.c": "2720861b75f6c84d2d73fafd2d287514803d82fe07b914484e885195eb30121b",
+        "preprocess.c": "a8b0c81794b54b83eefcbaf7a6a3ba4323dbb2fe4f6dc9908d2d1cb7b59be258",
+        "re.h": "0bef5ad43074409b9952734d8fd7548a847b4307960b697a4064daa1a6f01339",
+        "sgrep.c": "6c6de430902505dac1e1a58f1134259f337b2194043976755c21008224b2d926",
+        "utilities.c": "d2d42b9824f4d3353c1128ec49f2a4e0448465f8ae197602605ef0457e73ce77"
+      }
+    },
+    "llvmts-ms-cdecl": {
+      "repository": "https://github.com/llvm/llvm-test-suite",
+      "commit": "3459fcc92182642b087a0c224654e4094fe8cc31",
+      "folder": "MultiSource/Benchmarks/Prolangs-C/cdecl",
+      "files": {
+        "cdlex.c.source": "eebfdb0832590b4436e797e10ae0c294e25db484023f42c5916e5737241b15a7"
+      }
+    },
+    "cbench-network-patricia": {
+      "repository": "https://github.com/ctuning/ctuning-programs",
+      "commit": "a7136ec8b58b6f14660fffe67ffffd63d24a53a8",
+      "folder": "program/cbench-network-patricia",
+      "files": {
+        "patricia.c": "5b71af816f734cc492f48c705ed100742a05fce13c82c009d519f51f52786cb7",
+        "patricia.h": "153821d15853a1ba48232ad3e38c4b9a1c2c93980c8d3a12204c7863a1f9ff25",
+        "patricia_test.c": "c5c195f067e257ca11b1981e1997a2a4f040bfbb67cdf2af230865099c89f416"
+      }
+    },
+    "mibench-network-patricia": {
+      "repository": "https://github.com/embecosm/mibench",
+      "commit": "0f3cbcf6b3d589a2b0753cfb9289ddf40b6b9ed8",
+      "folder": "network/patricia",
+      "files": {
+        "patricia.c": "3ae5993c32ab8f53dd2b76fcd82012a090b98eb1de9c27b86afe33c724266ed0",
+        "patricia.h": "8cbd4e20fb4ee57cd777b7d4f7eb3e8ab0945c0f30598a2ce4824f3de68ab131",
+        "patricia_test.c": "0b53de7bcab0b0971871b27f675432a1b852901a88147d607738d5d20c2cc1f2"
+      }
+    }
+  }
+}

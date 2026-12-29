@@ -1,0 +1,12 @@
+# Tested combination: Python 3.11.15, torch 2.5.1+cu121, transformers 5.14.1, numpy 2.0.2. The lower bounds below are not
+# all tested; the encoder calls Qwen decoder layers directly, so other transformers versions may not work.
+numpy>=1.26
+torch>=2.4
+transformers>=4.52      # encoder only (Qwen/Qwen2.5-Coder-1.5B, downloaded from Hugging Face on first use)
+huggingface_hub>=0.30   # scripts/download_weights.py (weights from the Hugging Face repo RS9977/Clew)
+safetensors>=0.4        # weight files (weights/*/*.safetensors)
+# Not pip-installable, needed for the encoder / for building the result:
+#   clang from LLVM 22 (we used conda-forge clang 22.1.8) to emit -O0 LLVM IR for the encoder
+#   GCC 14 (we used conda-forge gcc 14.4.0) to build the selected configurations
+#   llvm-readelf (from LLVM, for example conda-forge llvm-tools) to measure code size: the sum of the sizes of the
+#   sections with the executable flag (X) in the linked binary's section headers; Linux x86-64, as in the paper

@@ -1,0 +1,3007 @@
+{
+ "benchmarks": [
+  {
+   "name": "cbench-automotive-bitcount",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-automotive-bitcount",
+   "sources": [
+    "bitarray.c",
+    "bitcnt_1.c",
+    "bitcnt_2.c",
+    "bitcnt_3.c",
+    "bitcnt_4.c",
+    "bitcnts.c",
+    "bitfiles.c",
+    "bitstrng.c",
+    "bstr_i.c"
+   ],
+   "binary": "cbench-automotive-bitcount",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "50000"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "8911b6f7ac43ba4791c496928dd0a3aac85e7767"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-automotive-qsort1",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-automotive-qsort1",
+   "sources": [
+    "ctuning-rtl.c",
+    "qsort.c",
+    "qsort_large.c"
+   ],
+   "binary": "cbench-automotive-qsort1",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.txt"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "fa68ba8900856e763fd296f7fbacf805c1fc637b"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-automotive-susan",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-automotive-susan",
+   "sources": [
+    "susan.c"
+   ],
+   "binary": "cbench-automotive-susan",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.pgm",
+      "tmp-output.tmp",
+      "-c"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "69b18958d3e9c48792d25b6405e9eda302863065"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-bzip2",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-bzip2",
+   "sources": [
+    "blocksort.c",
+    "bzip2.c",
+    "bzlib.c",
+    "compress.c",
+    "crctable.c",
+    "ctuning-rtl.c",
+    "decompress.c",
+    "huffman.c",
+    "randtable.c"
+   ],
+   "binary": "cbench-bzip2",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "-d",
+      "-k",
+      "-f",
+      "data.bz2"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "5da69a897e80689c2896d1d20cf80f92d23a02ac"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-consumer-jpeg-c",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-consumer-jpeg-c",
+   "sources": [
+    "cdjpeg.c",
+    "cjpeg.c",
+    "ctuning-rtl.c",
+    "jcapimin.c",
+    "jcapistd.c",
+    "jccoefct.c",
+    "jccolor.c",
+    "jcdctmgr.c",
+    "jchuff.c",
+    "jcinit.c",
+    "jcmainct.c",
+    "jcmarker.c",
+    "jcmaster.c",
+    "jcomapi.c",
+    "jcparam.c",
+    "jcphuff.c",
+    "jcprepct.c",
+    "jcsample.c",
+    "jctrans.c",
+    "jdapimin.c",
+    "jdapistd.c",
+    "jdatadst.c",
+    "jdatasrc.c",
+    "jdcoefct.c",
+    "jdcolor.c",
+    "jddctmgr.c",
+    "jdhuff.c",
+    "jdinput.c",
+    "jdmainct.c",
+    "jdmarker.c",
+    "jdmaster.c",
+    "jdmerge.c",
+    "jdphuff.c",
+    "jdpostct.c",
+    "jdsample.c",
+    "jdtrans.c",
+    "jerror.c",
+    "jfdctflt.c",
+    "jfdctfst.c",
+    "jfdctint.c",
+    "jidctflt.c",
+    "jidctfst.c",
+    "jidctint.c",
+    "jidctred.c",
+    "jmemansi.c",
+    "jmemmgr.c",
+    "jquant1.c",
+    "jquant2.c",
+    "jutils.c",
+    "rdbmp.c",
+    "rdgif.c",
+    "rdppm.c",
+    "rdrle.c",
+    "rdswitch.c",
+    "rdtarga.c"
+   ],
+   "binary": "cbench-consumer-jpeg-c",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "-dct",
+      "int",
+      "-progressive",
+      "-opt",
+      "-outfile",
+      "tmp-output.tmp",
+      "data.ppm"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "a59e5ced4d6f959a4221ab7bf586b5773f329dd6"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-consumer-jpeg-d",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-consumer-jpeg-d",
+   "sources": [
+    "cdjpeg.c",
+    "ctuning-rtl.c",
+    "djpeg.c",
+    "jcapimin.c",
+    "jcapistd.c",
+    "jccoefct.c",
+    "jccolor.c",
+    "jcdctmgr.c",
+    "jchuff.c",
+    "jcinit.c",
+    "jcmainct.c",
+    "jcmarker.c",
+    "jcmaster.c",
+    "jcomapi.c",
+    "jcparam.c",
+    "jcphuff.c",
+    "jcprepct.c",
+    "jcsample.c",
+    "jctrans.c",
+    "jdapimin.c",
+    "jdapistd.c",
+    "jdatadst.c",
+    "jdatasrc.c",
+    "jdcoefct.c",
+    "jdcolor.c",
+    "jddctmgr.c",
+    "jdhuff.c",
+    "jdinput.c",
+    "jdmainct.c",
+    "jdmarker.c",
+    "jdmaster.c",
+    "jdmerge.c",
+    "jdphuff.c",
+    "jdpostct.c",
+    "jdsample.c",
+    "jdtrans.c",
+    "jerror.c",
+    "jfdctflt.c",
+    "jfdctfst.c",
+    "jfdctint.c",
+    "jidctflt.c",
+    "jidctfst.c",
+    "jidctint.c",
+    "jidctred.c",
+    "jmemansi.c",
+    "jmemmgr.c",
+    "jquant1.c",
+    "jquant2.c",
+    "jutils.c",
+    "rdcolmap.c",
+    "wrbmp.c",
+    "wrgif.c",
+    "wrppm.c",
+    "wrrle.c",
+    "wrtarga.c"
+   ],
+   "binary": "cbench-consumer-jpeg-d",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "-dct",
+      "int",
+      "-ppm",
+      "-outfile",
+      "tmp-output.tmp",
+      "data.jpg"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "906dd594f73900b7e7aa10e649da6069a63a96d5"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-consumer-tiff2bw",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-consumer-tiff2bw",
+   "sources": [
+    "ctuning-rtl.c",
+    "getopt.c",
+    "tif_aux.c",
+    "tif_close.c",
+    "tif_codec.c",
+    "tif_compress.c",
+    "tif_dir.c",
+    "tif_dirinfo.c",
+    "tif_dirread.c",
+    "tif_dirwrite.c",
+    "tif_dumpmode.c",
+    "tif_error.c",
+    "tif_fax3.c",
+    "tif_fax3sm.c",
+    "tif_flush.c",
+    "tif_getimage.c",
+    "tif_jpeg.c",
+    "tif_luv.c",
+    "tif_lzw.c",
+    "tif_next.c",
+    "tif_open.c",
+    "tif_packbits.c",
+    "tif_pixarlog.c",
+    "tif_predict.c",
+    "tif_print.c",
+    "tif_read.c",
+    "tif_strip.c",
+    "tif_swab.c",
+    "tif_thunder.c",
+    "tif_tile.c",
+    "tif_unix.c",
+    "tif_version.c",
+    "tif_warning.c",
+    "tif_write.c",
+    "tif_zip.c",
+    "tiff2bw.c"
+   ],
+   "binary": "cbench-consumer-tiff2bw",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.tiff",
+      "tmp-output.tmp"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e9909527844c95ff80d5bf6c3d392d72bd3e12ea"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-consumer-tiff2dither",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-consumer-tiff2dither",
+   "sources": [
+    "ctuning-rtl.c",
+    "getopt.c",
+    "tif_aux.c",
+    "tif_close.c",
+    "tif_codec.c",
+    "tif_compress.c",
+    "tif_dir.c",
+    "tif_dirinfo.c",
+    "tif_dirread.c",
+    "tif_dirwrite.c",
+    "tif_dumpmode.c",
+    "tif_error.c",
+    "tif_fax3.c",
+    "tif_fax3sm.c",
+    "tif_flush.c",
+    "tif_getimage.c",
+    "tif_jpeg.c",
+    "tif_luv.c",
+    "tif_lzw.c",
+    "tif_next.c",
+    "tif_open.c",
+    "tif_packbits.c",
+    "tif_pixarlog.c",
+    "tif_predict.c",
+    "tif_print.c",
+    "tif_read.c",
+    "tif_strip.c",
+    "tif_swab.c",
+    "tif_thunder.c",
+    "tif_tile.c",
+    "tif_unix.c",
+    "tif_version.c",
+    "tif_warning.c",
+    "tif_write.c",
+    "tif_zip.c",
+    "tiff2rgba.c"
+   ],
+   "binary": "cbench-consumer-tiff2dither",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.tiff",
+      "tmp-output.tmp"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "5c02443d1092412cea940d985db5801a193b71ab"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-consumer-tiff2median",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-consumer-tiff2median",
+   "sources": [
+    "ctuning-rtl.c",
+    "getopt.c",
+    "tif_aux.c",
+    "tif_close.c",
+    "tif_codec.c",
+    "tif_compress.c",
+    "tif_dir.c",
+    "tif_dirinfo.c",
+    "tif_dirread.c",
+    "tif_dirwrite.c",
+    "tif_dumpmode.c",
+    "tif_error.c",
+    "tif_fax3.c",
+    "tif_fax3sm.c",
+    "tif_flush.c",
+    "tif_getimage.c",
+    "tif_jpeg.c",
+    "tif_luv.c",
+    "tif_lzw.c",
+    "tif_next.c",
+    "tif_open.c",
+    "tif_packbits.c",
+    "tif_pixarlog.c",
+    "tif_predict.c",
+    "tif_print.c",
+    "tif_read.c",
+    "tif_strip.c",
+    "tif_swab.c",
+    "tif_thunder.c",
+    "tif_tile.c",
+    "tif_unix.c",
+    "tif_version.c",
+    "tif_warning.c",
+    "tif_write.c",
+    "tif_zip.c",
+    "tiffdither.c"
+   ],
+   "binary": "cbench-consumer-tiff2median",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.tiff",
+      "tmp-output.tmp"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "fd1b5eb4ff221bab52ccd9649e49dcd8311a680d"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-consumer-tiff2rgba",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-consumer-tiff2rgba",
+   "sources": [
+    "ctuning-rtl.c",
+    "getopt.c",
+    "tif_aux.c",
+    "tif_close.c",
+    "tif_codec.c",
+    "tif_compress.c",
+    "tif_dir.c",
+    "tif_dirinfo.c",
+    "tif_dirread.c",
+    "tif_dirwrite.c",
+    "tif_dumpmode.c",
+    "tif_error.c",
+    "tif_fax3.c",
+    "tif_fax3sm.c",
+    "tif_flush.c",
+    "tif_getimage.c",
+    "tif_jpeg.c",
+    "tif_luv.c",
+    "tif_lzw.c",
+    "tif_next.c",
+    "tif_open.c",
+    "tif_packbits.c",
+    "tif_pixarlog.c",
+    "tif_predict.c",
+    "tif_print.c",
+    "tif_read.c",
+    "tif_strip.c",
+    "tif_swab.c",
+    "tif_thunder.c",
+    "tif_tile.c",
+    "tif_unix.c",
+    "tif_version.c",
+    "tif_warning.c",
+    "tif_write.c",
+    "tif_zip.c",
+    "tiffmedian.c"
+   ],
+   "binary": "cbench-consumer-tiff2rgba",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "-c",
+      "none",
+      "data.tiff",
+      "tmp-output.tmp"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "6cbdcaa4e176e216da42573893a3ddadb6fa6c8f"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-network-dijkstra",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-network-dijkstra",
+   "sources": [
+    "dijkstra_large.c"
+   ],
+   "binary": "cbench-network-dijkstra",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.txt"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "92e5df72fd1193a90b82bc545963a96034e54556"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-network-patricia",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-network-patricia",
+   "sources": [
+    "ctuning-rtl.c",
+    "patricia.c",
+    "patricia_test.c"
+   ],
+   "binary": "cbench-network-patricia",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.txt"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "26fb058d219adbaf8d8e3312fa34395f5a3ae36b"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-security-blowfish",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-security-blowfish",
+   "sources": [
+    "bf.c",
+    "bf_cbc.c",
+    "bf_cfb64.c",
+    "bf_ecb.c",
+    "bf_enc.c",
+    "bf_ofb64.c",
+    "bf_skey.c"
+   ],
+   "binary": "cbench-security-blowfish",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "d",
+      "data.benc",
+      "tmp-output.tmp",
+      "1234567890abcdeffedcba0987654321"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "5a3ebfe95c326b4899dc5eaf4c1ec57acfa61986"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-telecom-adpcm-c",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-telecom-adpcm-c",
+   "sources": [
+    "adpcm.c",
+    "rawcaudio.c"
+   ],
+   "binary": "cbench-telecom-adpcm-c",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": "data.pcm"
+    }
+   ],
+   "golden": {
+    "gcc14": "1cc27b918e2bb67a20fd0d1d59c74bfe75220e87"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-telecom-adpcm-d",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-telecom-adpcm-d",
+   "sources": [
+    "adpcm.c",
+    "rawdaudio.c"
+   ],
+   "binary": "cbench-telecom-adpcm-d",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": "data.adpcm"
+    }
+   ],
+   "golden": {
+    "gcc14": "ac9381c687e6e25a9e10c41449b5a9a2e714091b"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "cbench-telecom-crc32",
+   "suite": "cbench",
+   "directory": "data/benchmarks/src/cbench-telecom-crc32",
+   "sources": [
+    "crc_32.c",
+    "ctuning-rtl.c"
+   ],
+   "binary": "cbench-telecom-crc32",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "data.txt"
+     ],
+     "stdout_to": "tmp-output1.tmp",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "01d426bdc4db091d65ea6ff0a8f818228160f492"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "llvmts-Benchmarks-BenchmarkGame-n-body",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-BenchmarkGame-n-body",
+   "sources": [
+    "n-body.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "513fc53404a3825a09ed7aaa9c0a7d6151e96fdf"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-BenchmarkGame-n-body",
+   "collection": "SingleSource/Benchmarks/BenchmarkGame"
+  },
+  {
+   "name": "llvmts-Benchmarks-BenchmarkGame-partialsums",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-BenchmarkGame-partialsums",
+   "sources": [
+    "partialsums.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "a0aef930a6bee5bd407d4a7bf13b90ca0ccb2b59"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-BenchmarkGame-partialsums",
+   "collection": "SingleSource/Benchmarks/BenchmarkGame"
+  },
+  {
+   "name": "llvmts-Benchmarks-McGill-chomp",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-McGill-chomp",
+   "sources": [
+    "chomp.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "4fe79bb56e1f60ca1b63edc33af812b1b9e071fe"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-McGill-chomp",
+   "collection": "SingleSource/Benchmarks/McGill"
+  },
+  {
+   "name": "llvmts-Benchmarks-McGill-exptree",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-McGill-exptree",
+   "sources": [
+    "exptree.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e6f8b350485a78dc2f467c84d0920f17ec613b40"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-McGill-exptree",
+   "collection": "SingleSource/Benchmarks/McGill"
+  },
+  {
+   "name": "llvmts-Benchmarks-McGill-misr",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-McGill-misr",
+   "sources": [
+    "misr.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "61400bf08a3641f2e4b7675e59d5723ee7cc6ef2"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-McGill-misr",
+   "collection": "SingleSource/Benchmarks/McGill"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-evalloop",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-evalloop",
+   "sources": [
+    "evalloop.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "6a79cbf19f5e8f84780d81e43abac4d72604f828"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-evalloop",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-fbench",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-fbench",
+   "sources": [
+    "fbench.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "a23ed8e829b910b0ccbef4336c47e076352452a8"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-fbench",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-flops-1",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-flops-1",
+   "sources": [
+    "flops-1.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "7f4639b60739288c6719e7d502721c7a6e98676a"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-flops-1",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-flops-2",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-flops-2",
+   "sources": [
+    "flops-2.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "0032eb4b510be191f16933a705360208d38e9736"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-flops-2",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-flops-3",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-flops-3",
+   "sources": [
+    "flops-3.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "dd326a8e3e0150be6a358c089a4e4212c0fad9cd"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-flops-3",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-flops-4",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-flops-4",
+   "sources": [
+    "flops-4.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "5ac675c1ed4679ca33597f6fe1bba828230796bd"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-flops-4",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-himenobmtxpa",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-himenobmtxpa",
+   "sources": [
+    "himenobmtxpa.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "3b86390ed22b6c1b22bf19b80fe1e1a961a91716"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-himenobmtxpa",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-mandel",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-mandel",
+   "sources": [
+    "mandel.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "f3b97c7d9beb6d1422b22ea9b27d1d7ae734571f"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-mandel",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-mandel-2",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-mandel-2",
+   "sources": [
+    "mandel-2.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "01f84c7e070ae11cf1ee20175ae88948eaaef251"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-mandel-2",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-matmul_f64_4x4",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-matmul_f64_4x4",
+   "sources": [
+    "matmul_f64_4x4.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "7a17f305de4ba9bb5f32b7e1ede0a7843ae2bf60"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-matmul_f64_4x4",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-richards_benchmark",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-richards_benchmark",
+   "sources": [
+    "richards_benchmark.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "d0e207d140c1d6199b60e0f58031999233b20977"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-richards_benchmark",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Misc-whetstone",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Misc-whetstone",
+   "sources": [
+    "whetstone.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "fd85db2e594568ba7fd5dc3105487e4fa92b09cf"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Misc-whetstone",
+   "collection": "SingleSource/Benchmarks/Misc"
+  },
+  {
+   "name": "llvmts-Benchmarks-Stanford-Oscar",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Stanford-Oscar",
+   "sources": [
+    "Oscar.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "aa5decbeb028c4377f4754b1de1df4cec5ec49e7"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Stanford-Oscar",
+   "collection": "SingleSource/Benchmarks/Stanford"
+  },
+  {
+   "name": "llvmts-Benchmarks-Stanford-Puzzle",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Stanford-Puzzle",
+   "sources": [
+    "Puzzle.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "a627ba4761bff19c9e1c0f24cefa28bb121037b5"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Stanford-Puzzle",
+   "collection": "SingleSource/Benchmarks/Stanford"
+  },
+  {
+   "name": "llvmts-Benchmarks-Stanford-Towers",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Benchmarks-Stanford-Towers",
+   "sources": [
+    "Towers.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "8d44927620246c7c39905dceef3d367c68c4961a"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Benchmarks-Stanford-Towers",
+   "collection": "SingleSource/Benchmarks/Stanford"
+  },
+  {
+   "name": "llvmts-Regression-C-casts",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Regression-C-casts",
+   "sources": [
+    "casts.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "f5ec1007022eb20eddf11b29591e7c600f88bcdd"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Regression-C-casts",
+   "collection": "SingleSource/Regression/C"
+  },
+  {
+   "name": "llvmts-Regression-C-uint64_to_float",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Regression-C-uint64_to_float",
+   "sources": [
+    "uint64_to_float.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "b76f95a9cebc32946284b60e96a5cc2ffe5ec8f6"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Regression-C-uint64_to_float",
+   "collection": "SingleSource/Regression/C"
+  },
+  {
+   "name": "llvmts-UnitTests-2003-05-07-VarArgs",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-2003-05-07-VarArgs",
+   "sources": [
+    "2003-05-07-VarArgs.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "f5116eb8d2b742b6786c1a8577680e3f1043e93a"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-2003-05-07-VarArgs",
+   "collection": "SingleSource/UnitTests"
+  },
+  {
+   "name": "llvmts-UnitTests-2003-05-26-Shorts",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-2003-05-26-Shorts",
+   "sources": [
+    "2003-05-26-Shorts.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "31bfae59aba77d0bbf6040ca2dfdf5cf1ca1cd09"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-2003-05-26-Shorts",
+   "collection": "SingleSource/UnitTests"
+  },
+  {
+   "name": "llvmts-UnitTests-2003-08-11-VaListArg",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-2003-08-11-VaListArg",
+   "sources": [
+    "2003-08-11-VaListArg.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "9900be67293b3653c4ad457b7d8a9523d1145fab"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-2003-08-11-VaListArg",
+   "collection": "SingleSource/UnitTests"
+  },
+  {
+   "name": "llvmts-UnitTests-2005-05-11-Popcount-ffs-fls",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-2005-05-11-Popcount-ffs-fls",
+   "sources": [
+    "2005-05-11-Popcount-ffs-fls.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "2e9cd5c7a7d655d254fdb42f661a3a0f9cae14b4"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-2005-05-11-Popcount-ffs-fls",
+   "collection": "SingleSource/UnitTests"
+  },
+  {
+   "name": "llvmts-UnitTests-2006-12-11-LoadConstants",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-2006-12-11-LoadConstants",
+   "sources": [
+    "2006-12-11-LoadConstants.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "704f47f64f784d29229f8fca8c4a22938800a6ec"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-2006-12-11-LoadConstants",
+   "collection": "SingleSource/UnitTests"
+  },
+  {
+   "name": "llvmts-UnitTests-Integer-general-test",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-Integer-general-test",
+   "sources": [
+    "general-test.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "85dfa6300b9096f04ac964632db3a1c7ddb96951"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-Integer-general-test",
+   "collection": "SingleSource/UnitTests/Integer"
+  },
+  {
+   "name": "llvmts-UnitTests-Integer-list",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-Integer-list",
+   "sources": [
+    "list.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "be9f2a4eeb2de793d413787ce56f48b1fd20dcce"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-Integer-list",
+   "collection": "SingleSource/UnitTests/Integer"
+  },
+  {
+   "name": "llvmts-UnitTests-SignlessTypes-div",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-SignlessTypes-div",
+   "sources": [
+    "div.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "d768d810ea3715d648e588bc976e38d43b7b325e"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-SignlessTypes-div",
+   "collection": "SingleSource/UnitTests/SignlessTypes"
+  },
+  {
+   "name": "llvmts-UnitTests-SignlessTypes-rem",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-SignlessTypes-rem",
+   "sources": [
+    "rem.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "28c5fc04f9a07b798054d01f415067fb05cc4509"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-SignlessTypes-rem",
+   "collection": "SingleSource/UnitTests/SignlessTypes"
+  },
+  {
+   "name": "llvmts-UnitTests-SignlessTypes-shr",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-SignlessTypes-shr",
+   "sources": [
+    "shr.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "7288cbe7b577b034512cd8bddc9c751b53f7ab5d"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-SignlessTypes-shr",
+   "collection": "SingleSource/UnitTests/SignlessTypes"
+  },
+  {
+   "name": "llvmts-UnitTests-Vector-constpool",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-UnitTests-Vector-constpool",
+   "sources": [
+    "constpool.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e55b441aa55f5932df2536ff51381b84e425ab24"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-UnitTests-Vector-constpool",
+   "collection": "SingleSource/UnitTests/Vector"
+  },
+  {
+   "name": "llvmts-Vector-SSE-sse.expandfft",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Vector-SSE-sse.expandfft",
+   "sources": [
+    "sse.expandfft.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e39c9af0603a0369f84f24b56cb24b4ea4ab0b62"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Vector-SSE-sse.expandfft",
+   "collection": "SingleSource/UnitTests/Vector/SSE"
+  },
+  {
+   "name": "llvmts-Vector-SSE-sse.stepfft",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-Vector-SSE-sse.stepfft",
+   "sources": [
+    "sse.stepfft.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e39c9af0603a0369f84f24b56cb24b4ea4ab0b62"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-Vector-SSE-sse.stepfft",
+   "collection": "SingleSource/UnitTests/Vector/SSE"
+  },
+  {
+   "name": "llvmts-gcc-c-torture-execute-vfprintf-1",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-gcc-c-torture-execute-vfprintf-1",
+   "sources": [
+    "vfprintf-1.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "ef4b1c093dd76201bbcaf301f54315257146b19b"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-gcc-c-torture-execute-vfprintf-1",
+   "collection": "SingleSource/Regression/C/gcc-c-torture/execute"
+  },
+  {
+   "name": "llvmts-gcc-c-torture-execute-vprintf-1",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-gcc-c-torture-execute-vprintf-1",
+   "sources": [
+    "vprintf-1.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "ef4b1c093dd76201bbcaf301f54315257146b19b"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-gcc-c-torture-execute-vprintf-1",
+   "collection": "SingleSource/Regression/C/gcc-c-torture/execute"
+  },
+  {
+   "name": "llvmts-ms-01-qbsort",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-01-qbsort",
+   "sources": [
+    "benchmark.c",
+    "readlist.c",
+    "sort.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "1000",
+      "<",
+      "benchmark.in3"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "531d7e8ef1f90a8400fc23e9a241b428ab9afb49"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-01-qbsort",
+   "collection": "MultiSource/Benchmarks/McCat/01-qbsort"
+  },
+  {
+   "name": "llvmts-ms-03-testtrie",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-03-testtrie",
+   "sources": [
+    "charsequence.c",
+    "main.c",
+    "trie.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "testtrie.in2"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "7e042e0e7d79b53af918a94d9e90950c74fcd5c4"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-03-testtrie",
+   "collection": "MultiSource/Benchmarks/McCat/03-testtrie"
+  },
+  {
+   "name": "llvmts-ms-05-eks",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-05-eks",
+   "sources": [
+    "Divsol.c",
+    "Jacobi.c",
+    "MM.c",
+    "QRfact.c",
+    "Triang.c",
+    "main.c",
+    "print.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "d532d52a1273579b3c16f45966652ba24e64d448"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-05-eks",
+   "collection": "MultiSource/Benchmarks/McCat/05-eks"
+  },
+  {
+   "name": "llvmts-ms-08-main",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-08-main",
+   "sources": [
+    "convert.c",
+    "main.c",
+    "object.c",
+    "trig.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "593c2dd9897ea51c2d5c824dab9378633a9de848"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-08-main",
+   "collection": "MultiSource/Benchmarks/McCat/08-main"
+  },
+  {
+   "name": "llvmts-ms-12-IOtest",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-12-IOtest",
+   "sources": [
+    "IOtest.c",
+    "IOtestA.c",
+    "IOtestB.c",
+    "IOtestC.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "95d96e8bc0978e64110f832f4355066d36b1a6d9"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-12-IOtest",
+   "collection": "MultiSource/Benchmarks/McCat/12-IOtest"
+  },
+  {
+   "name": "llvmts-ms-15-trie",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-15-trie",
+   "sources": [
+    "trie.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "46afb425d3ea9b8109328fabc8db308d845d6b17"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-15-trie",
+   "collection": "MultiSource/Benchmarks/McCat/15-trie"
+  },
+  {
+   "name": "llvmts-ms-18-imp",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-18-imp",
+   "sources": [
+    "L_canny.c",
+    "main.c",
+    "pgm.c",
+    "textloc.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "./sg01.imp"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "0ac8f0cee6270ce45ec5433a4f37c45dc2b6fcac"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-18-imp",
+   "collection": "MultiSource/Benchmarks/McCat/18-imp"
+  },
+  {
+   "name": "llvmts-ms-8b10b",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-8b10b",
+   "sources": [
+    "calc.c",
+    "main.c",
+    "testbench.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "input.txt",
+      "2000"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "237e237a86177313b9daf0f65c5ea34dd819723f"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-8b10b",
+   "collection": "MultiSource/Benchmarks/VersaBench/8b10b"
+  },
+  {
+   "name": "llvmts-ms-Fhourstones-3.1",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-Fhourstones-3.1",
+   "sources": [
+    "SearchGame.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "<",
+      "${INPUTS}"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "31cfeba8c13a882225a8afe9e7ab86ee67d3240d"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-Fhourstones-3.1",
+   "collection": "MultiSource/Benchmarks/Fhourstones-3.1"
+  },
+  {
+   "name": "llvmts-ms-OptimizerEval",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-OptimizerEval",
+   "sources": [
+    "cprop.c",
+    "dead.c",
+    "main.c",
+    "motion.c",
+    "strength.c",
+    "valnum.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "4291404c4a08a208837dcbe1aa462d9acd6b387b"
+   },
+   "use_stdout": false,
+   "note": "use_stdout is false and the runs create no files, so golden.gcc14 is the SHA-1 of rc=0: the output check tests only that the program exits with status 0.",
+   "family": "llvmts:llvmts-ms-OptimizerEval",
+   "collection": "MultiSource/Benchmarks/OptimizerEval"
+  },
+  {
+   "name": "llvmts-ms-RSBench",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-RSBench",
+   "sources": [
+    "glibc_compat_rand.c",
+    "init.c",
+    "io.c",
+    "main.c",
+    "material.c",
+    "utils.c",
+    "xs_kernel.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "-s",
+      "small",
+      "-l",
+      "100000",
+      "-p",
+      "1000",
+      "-w",
+      "1000"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "cbd63d6c5b1648291e529e7c696ee3156d31f7e3"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-RSBench",
+   "collection": "MultiSource/Benchmarks/DOE-ProxyApps-C/RSBench"
+  },
+  {
+   "name": "llvmts-ms-SimpleMOC",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-SimpleMOC",
+   "sources": [
+    "comms.c",
+    "glibc_compat_rand.c",
+    "init.c",
+    "io.c",
+    "main.c",
+    "papi.c",
+    "solver.c",
+    "source.c",
+    "test.c",
+    "tracks.c",
+    "utils.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "-i",
+      "default.in"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "ffc5c614faba8db2345dbf415519245ec5433565"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-SimpleMOC",
+   "collection": "MultiSource/Benchmarks/DOE-ProxyApps-C/SimpleMOC"
+  },
+  {
+   "name": "llvmts-ms-agrep",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-agrep",
+   "sources": [
+    "asearch.c",
+    "asearch1.c",
+    "bitap.c",
+    "checkfile.c",
+    "compat.c",
+    "follow.c",
+    "main.c",
+    "maskgen.c",
+    "mgrep.c",
+    "parse.c",
+    "preprocess.c",
+    "sgrep.c",
+    "utilities.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "-2",
+      "int",
+      "InstructionCombining.cpp.txt"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "51df2b518acdcb066b2234e36c0af7bb1d089ecb"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-agrep",
+   "collection": "MultiSource/Benchmarks/Prolangs-C/agrep"
+  },
+  {
+   "name": "llvmts-ms-aha",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-aha",
+   "sources": [
+    "aha.c",
+    "userfun.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "73d67aa38daddbd7d47b203060681c2b41214664"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-aha",
+   "collection": "MultiSource/Applications/aha"
+  },
+  {
+   "name": "llvmts-ms-allroots",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-allroots",
+   "sources": [
+    "all.c",
+    "horners.c",
+    "newton.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "67049d3ff0f5dc10e233335f8869f3c387ebade4"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-allroots",
+   "collection": "MultiSource/Benchmarks/Prolangs-C/allroots"
+  },
+  {
+   "name": "llvmts-ms-cdecl",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-cdecl",
+   "sources": [
+    "cdecl.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "<",
+      "testset"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "39429debf58163b53cae69d517d63f3c7f7e1a14"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-cdecl",
+   "collection": "MultiSource/Benchmarks/Prolangs-C/cdecl"
+  },
+  {
+   "name": "llvmts-ms-drop3",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-drop3",
+   "sources": [
+    "drop3.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "input-file"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "5adcdced4859e18097a9ec03cf3da74bbd561d0a"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-drop3",
+   "collection": "MultiSource/Benchmarks/BitBench/drop3"
+  },
+  {
+   "name": "llvmts-ms-espresso",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-espresso",
+   "sources": [
+    "cofactor.c",
+    "cols.c",
+    "compl.c",
+    "contain.c",
+    "cubestr.c",
+    "cvrin.c",
+    "cvrm.c",
+    "cvrmisc.c",
+    "cvrout.c",
+    "dominate.c",
+    "equiv.c",
+    "espresso.c",
+    "essen.c",
+    "exact.c",
+    "expand.c",
+    "gasp.c",
+    "getopt.c",
+    "gimpel.c",
+    "globals.c",
+    "hack.c",
+    "indep.c",
+    "irred.c",
+    "main.c",
+    "map.c",
+    "matrix.c",
+    "mincov.c",
+    "opo.c",
+    "pair.c",
+    "part.c",
+    "primes.c",
+    "reduce.c",
+    "rows.c",
+    "set.c",
+    "setc.c",
+    "sharp.c",
+    "sminterf.c",
+    "solution.c",
+    "sparse.c",
+    "unate.c",
+    "utility.c",
+    "verify.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "-t",
+      "INPUT/largest.espresso"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "4b6a541bbbb961cab3733f3ed2a7bae7c444dbd5"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-espresso",
+   "collection": "MultiSource/Benchmarks/MallocBench/espresso"
+  },
+  {
+   "name": "llvmts-ms-five11",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-five11",
+   "sources": [
+    "five11.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "input-file"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "cd04970c46ce0d62e19d4f5906cd73f34ae38d54"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-five11",
+   "collection": "MultiSource/Benchmarks/BitBench/five11"
+  },
+  {
+   "name": "llvmts-ms-fixoutput",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-fixoutput",
+   "sources": [
+    "fixoutput.c",
+    "stringI.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "9ec4e2b8d4d4f699e524ca54203d8c14dad14991"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-fixoutput",
+   "collection": "MultiSource/Benchmarks/Prolangs-C/fixoutput"
+  },
+  {
+   "name": "llvmts-ms-ft",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-ft",
+   "sources": [
+    "Fheap.c",
+    "Fsanity.c",
+    "ft.c",
+    "graph.c",
+    "item.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "41efd609e4916510eb3d3c4c39928907a59509e7"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-ft",
+   "collection": "MultiSource/Benchmarks/Ptrdist/ft"
+  },
+  {
+   "name": "llvmts-ms-g721encode",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-g721encode",
+   "sources": [
+    "encode.c",
+    "g711.c",
+    "g721.c",
+    "g723_24.c",
+    "g723_40.c",
+    "g72x.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "-4",
+      "-l",
+      "<",
+      "clinton.pcm"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "4291404c4a08a208837dcbe1aa462d9acd6b387b"
+   },
+   "use_stdout": false,
+   "note": "use_stdout is false and the runs create no files, so golden.gcc14 is the SHA-1 of rc=0: the output check tests only that the program exits with status 0.",
+   "family": "llvmts:llvmts-ms-g721encode",
+   "collection": "MultiSource/Benchmarks/mediabench/g721/g721encode"
+  },
+  {
+   "name": "llvmts-ms-gnugo",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-gnugo",
+   "sources": [
+    "count.c",
+    "countlib.c",
+    "endgame.c",
+    "eval.c",
+    "exambord.c",
+    "findcolr.c",
+    "findnext.c",
+    "findopen.c",
+    "findpatn.c",
+    "findsavr.c",
+    "findwinr.c",
+    "fioe.c",
+    "genmove.c",
+    "getij.c",
+    "getmove.c",
+    "initmark.c",
+    "main.c",
+    "matchpat.c",
+    "opening.c",
+    "openregn.c",
+    "random.c",
+    "seed.c",
+    "sethand.c",
+    "showbord.c",
+    "showinst.c",
+    "suicide.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "<",
+      "stdin"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "301d2892792895799816b874aa87183c941fe003"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-gnugo",
+   "collection": "MultiSource/Benchmarks/Prolangs-C/gnugo"
+  },
+  {
+   "name": "llvmts-ms-ks",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-ks",
+   "sources": [
+    "KS-1.c",
+    "KS-2.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "KL-4.in"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e94d914fddf8be8569197a182bea77fdf00b520d"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-ks",
+   "collection": "MultiSource/Benchmarks/Ptrdist/ks"
+  },
+  {
+   "name": "llvmts-ms-miniGMG",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-miniGMG",
+   "sources": [
+    "box.c",
+    "mg.c",
+    "miniGMG.c",
+    "operators.ompif.c",
+    "solver.c",
+    "timer.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "5",
+      "2",
+      "2",
+      "2",
+      "1",
+      "1",
+      "1"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "de54e1d39fe21272e2d883a95d5097121de43ad9"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-miniGMG",
+   "collection": "MultiSource/Benchmarks/DOE-ProxyApps-C/miniGMG"
+  },
+  {
+   "name": "llvmts-ms-plot2fig",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-plot2fig",
+   "sources": [
+    "alabel.c",
+    "arc.c",
+    "circle.c",
+    "closepl.c",
+    "color.c",
+    "cont.c",
+    "dot.c",
+    "draw_line.c",
+    "erase.c",
+    "fill.c",
+    "fontname.c",
+    "fontsize.c",
+    "label.c",
+    "line.c",
+    "linemod.c",
+    "move.c",
+    "openpl.c",
+    "plot.c",
+    "point.c",
+    "rotate.c",
+    "space.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "83764731fd33f78ca84be6c5140b8a563066b861"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-plot2fig",
+   "collection": "MultiSource/Benchmarks/Prolangs-C/plot2fig"
+  },
+  {
+   "name": "llvmts-ms-power",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-power",
+   "sources": [
+    "build.c",
+    "compute.c",
+    "main.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "931b4127a6b46cbb6d0097de5f8e779c2def3d3d"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-power",
+   "collection": "MultiSource/Benchmarks/Olden/power"
+  },
+  {
+   "name": "llvmts-ms-sgefa",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-sgefa",
+   "sources": [
+    "blas.c",
+    "driver.c",
+    "sgefa.c",
+    "sgesl.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "4291404c4a08a208837dcbe1aa462d9acd6b387b"
+   },
+   "use_stdout": false,
+   "note": "use_stdout is false and the runs create no files, so golden.gcc14 is the SHA-1 of rc=0: the output check tests only that the program exits with status 0.",
+   "family": "llvmts:llvmts-ms-sgefa",
+   "collection": "MultiSource/Applications/sgefa"
+  },
+  {
+   "name": "llvmts-ms-siod",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-siod",
+   "sources": [
+    "siod.c",
+    "slib.c",
+    "sliba.c",
+    "slibu.c",
+    "trace.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "-v1",
+      "test.scm"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "3d7f747dcff44a9534ae74dae9f7f54b030e2cfe"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-siod",
+   "collection": "MultiSource/Applications/siod"
+  },
+  {
+   "name": "llvmts-ms-spiff",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-spiff",
+   "sources": [
+    "command.c",
+    "comment.c",
+    "compare.c",
+    "exact.c",
+    "float.c",
+    "floatrep.c",
+    "line.c",
+    "miller.c",
+    "misc.c",
+    "output.c",
+    "parse.c",
+    "spiff.c",
+    "strings.c",
+    "token.c",
+    "tol.c",
+    "visual.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "Sample.3",
+      "Sample.4"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e5b13a641160205e9e2c49d1550f15feed092e12"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-spiff",
+   "collection": "MultiSource/Applications/spiff"
+  },
+  {
+   "name": "llvmts-ms-uudecode",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-uudecode",
+   "sources": [
+    "uudecode.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "input-file"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "91184ad4309e98aa0f4a97c7e3c8da0441cfc13e"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-uudecode",
+   "collection": "MultiSource/Benchmarks/BitBench/uudecode"
+  },
+  {
+   "name": "llvmts-ms-uuencode",
+   "suite": "llvmts",
+   "directory": "data/benchmarks/src/llvmts-ms-uuencode",
+   "sources": [
+    "uuencode.c"
+   ],
+   "binary": "prog",
+   "link": [
+    "-lm"
+   ],
+   "std": "-std=gnu89",
+   "cflags": [],
+   "runs": [
+    {
+     "args": [
+      "input.txt"
+     ],
+     "stdout_to": null,
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "d6494290525d813942e00e448c1606c6fa75c9be"
+   },
+   "use_stdout": true,
+   "family": "llvmts:llvmts-ms-uuencode",
+   "collection": "MultiSource/Benchmarks/BitBench/uuencode"
+  },
+  {
+   "name": "mibench-automotive-basicmath",
+   "suite": "mibench",
+   "directory": "data/benchmarks/src/mibench-automotive-basicmath",
+   "sources": [
+    "basicmath_small.c",
+    "rad2deg.c",
+    "cubic.c",
+    "isqrt.c"
+   ],
+   "binary": "basicmath_small",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": "output_small.txt",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "bc60c0282eb021ea5b2dbc8ed6de036a8a544092"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "mibench-automotive-qsort",
+   "suite": "mibench",
+   "directory": "data/benchmarks/src/mibench-automotive-qsort",
+   "sources": [
+    "qsort_small.c"
+   ],
+   "binary": "qsort_small",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "input_small.dat"
+     ],
+     "stdout_to": "output_small.txt",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "2fb4e480c84f15f6f9fa9d3c7039162b84f37323"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "mibench-network-patricia",
+   "suite": "mibench",
+   "directory": "data/benchmarks/src/mibench-network-patricia",
+   "sources": [
+    "patricia.c",
+    "patricia_test.c"
+   ],
+   "binary": "patricia",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "small.udp"
+     ],
+     "stdout_to": "output_small.txt",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "e9b5333f18255e0dc015adaa850adbc8a75620cb"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "mibench-office-stringsearch",
+   "suite": "mibench",
+   "directory": "data/benchmarks/src/mibench-office-stringsearch",
+   "sources": [
+    "bmhasrch.c",
+    "bmhisrch.c",
+    "bmhsrch.c",
+    "pbmsrch_small.c"
+   ],
+   "binary": "search_small",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [],
+     "stdout_to": "output_small.txt",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "1f6da09b1bd3cd059c382cfeae49d368faea8b6d"
+   },
+   "use_stdout": true,
+   "cflags": []
+  },
+  {
+   "name": "mibench-telecomm-CRC32",
+   "suite": "mibench",
+   "directory": "data/benchmarks/src/mibench-telecomm-CRC32",
+   "sources": [
+    "crc_32.c"
+   ],
+   "binary": "crc",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "../adpcm/data/large.pcm"
+     ],
+     "stdout_to": "output_small.txt",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "3c28b3372f2ba5bbfa579c32551e9d14f3c81f6a"
+   },
+   "use_stdout": true,
+   "cflags": [],
+   "input_missing": true,
+   "note": "The input file named in args, ../adpcm/data/large.pcm (from the adpcm program of MiBench), is not included in this benchmark. Without it the program cannot open its input, prints an uninitialized CRC value and exits with status 1, so its output does not match golden.gcc14."
+  },
+  {
+   "name": "mibench-telecomm-FFT",
+   "suite": "mibench",
+   "directory": "data/benchmarks/src/mibench-telecomm-FFT",
+   "sources": [
+    "fftmisc.c",
+    "fourierf.c",
+    "main.c"
+   ],
+   "binary": "fft",
+   "link": [
+    "-lm"
+   ],
+   "runs": [
+    {
+     "args": [
+      "4",
+      "4096"
+     ],
+     "stdout_to": "output_small.txt",
+     "stdin_from": null
+    },
+    {
+     "args": [
+      "4",
+      "8192",
+      "-i"
+     ],
+     "stdout_to": "output_small.inv.txt",
+     "stdin_from": null
+    }
+   ],
+   "golden": {
+    "gcc14": "9039928e54f71145b5fe00519553c88b96fda93a"
+   },
+   "use_stdout": true,
+   "cflags": []
+  }
+ ]
+}

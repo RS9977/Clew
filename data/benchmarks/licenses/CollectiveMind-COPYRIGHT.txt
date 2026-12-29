@@ -1,0 +1,7 @@
+Collective Mind framework has been written from scratch by Grigori Fursin
+without reusing any external source codes.
+
+(C)opyright 2011-2013 by Grigori Fursin (INRIA, France)
+
+See cM CREDITS.txt for more detail.
+See cM LICENSE.txt for licensing terms.

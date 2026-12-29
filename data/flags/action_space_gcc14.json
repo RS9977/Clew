@@ -1,0 +1,466 @@
+{
+  "compiler": "gcc14",
+  "n_actions": 115,
+  "action_space": [
+    {
+      "flag": "-fpeephole2",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fsched-critical-path-heuristic",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fschedule-insns2",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fselective-scheduling2",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fomit-frame-pointer",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-frename-registers",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-funroll-all-loops",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-funroll-loops",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fsched-stalled-insns",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fsched2-use-superblocks",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fschedule-insns",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-ftree-ter",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fcprop-registers",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fsched-dep-count-heuristic",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fguess-branch-probability",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fif-conversion",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fsched-last-insn-heuristic",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftoplevel-reorder",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-coalesce-vars",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fcaller-saves",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fcrossjumping",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-foptimize-sibling-calls",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fshrink-wrap",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-sink",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-loop-optimize",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fexpensive-optimizations",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-finline",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fivopts",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fplt",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-free",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-dominator-opts",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-forwprop",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fgcse",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fmove-loop-invariants",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fthread-jumps",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-dce",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-vrp",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fcode-hoisting",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-tail-merge",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-pta",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fira-loop-pressure",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fforward-propagate",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fif-conversion2",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fira-hoist-pressure",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fkeep-gc-roots-live",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-flive-range-shrinkage",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fssa-phiopt",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fpartial-inlining",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fcse-follow-jumps",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-finline-small-functions",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-finline-functions-called-once",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-fre",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fstrict-aliasing",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-frerun-cse-after-loop",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-pre",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fira-share-spill-slots",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-loop-im",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fstore-merging",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-reassoc",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ffloat-store",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fipa-ra",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-ch",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-vectorize",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-ftree-pta",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-cp",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-modref",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-vrp",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fjump-tables",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fsched-pressure",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-ftree-dse",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-slp-vectorize",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fdce",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-scev-cprop",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fearly-inlining",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-sra",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fmodulo-sched",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fipa-stack-alignment",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-ccp",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-copy-prop",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-slsr",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fweb",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fipa-pure-const",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-loop-distribute-patterns",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-loop-ivcanon",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-faggressive-loop-optimizations",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fconserve-stack",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fdefer-pop",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-strict-aliasing",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-flra-remat",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-bit-ccp",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ftree-loop-vectorize",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-ftree-sra",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fbit-tests",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fgraphite",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fgraphite-identity",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-floop-nest-optimize",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-floop-parallelize-all",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-foptimize-strlen",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-ftree-phiprop",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fcombine-stack-adjustments",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fcompare-elim",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-finline-stringops",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-ftree-cselim",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fmove-loop-stores",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-freorder-functions",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fgcse-lm",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-bit-cp",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-reference-addressable",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fdse",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-ffinite-loops",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fipa-icf",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fipa-icf-functions",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fsignaling-nans",
+      "baseline_state": "disabled"
+    },
+    {
+      "flag": "-fsplit-wide-types",
+      "baseline_state": "enabled"
+    },
+    {
+      "flag": "-fstdarg-opt",
+      "baseline_state": "enabled"
+    }
+  ]
+}

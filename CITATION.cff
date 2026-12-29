@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use Clew or its benchmark, please cite our paper."
+title: "Clew"
+type: software
+license: Apache-2.0
+version: "1.0.0"
+repository-code: "https://github.com/RS9977/Clew"
+authors:
+  - family-names: Sajjadinasab
+    given-names: Reza
+    affiliation: Boston University
+  - family-names: Yao
+    given-names: Xiteng
+    affiliation: Boston University
+  - family-names: Arora
+    given-names: Sanjay
+    affiliation: Red Hat
+  - family-names: Drepper
+    given-names: Ulrich
+    affiliation: Red Hat
+  - family-names: Herbordt
+    given-names: Martin
+    affiliation: Boston University
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "Clew: Using Predicted Flag Effects to Reduce Code Size"
+  authors:
+    - family-names: Sajjadinasab
+      given-names: Reza
+    - family-names: Yao
+      given-names: Xiteng
+    - family-names: Arora
+      given-names: Sanjay
+    - family-names: Drepper
+      given-names: Ulrich
+    - family-names: Herbordt
+      given-names: Martin
+  year: 2026
+  notes: "arXiv preprint"

@@ -1,0 +1,64 @@
+*****************************************************************************************
+Collective Mind Infrastructure and Repository v1.x (cM)
+
+Copyright (c) 2011-2013 Grigori Fursin, INRIA
+All rights reserved.
+
+http://c-mind.org/repo
+http://cTuning.org/cm/wiki
+http://cTuning.org/tools/cm
+
+cM is distributed under new (3-clause) BSD license.
+
+*****************************************************************************************
+cM includes OpenME interactive interface to connect third-party software 
+written in C/C++/Fortran/Java/PHP with various licenses (BSD, GPL, LGPL, Apache) to cM.
+
+Hence, OpenME 1.x uses standard LGPL v3 license; see LICENSE.OpenME.LGPL.txt
+
+OpenME interactive interface v1.x (OpenME)
+
+Copyright (c) 2011-2013 Grigori Fursin, INRIA
+All rights reserved
+
+More info about OpenME:
+ http://cTuning.org/cm/wiki
+ http://cTuning.org/tools/cm
+
+OpenME for C,C++,Fortran uses third-party cjson library with BSD-style license
+*****************************************************************************************
+cM includes several third-party UNMODIFIED open-source tools to enhance cM functionality:
+
+Linux/Unix and Windows:
+
+* ElasticSearch,                 Apache 2.0 license
+* d3 web visualization software, new BSD license
+
+Windows-only (binary format):
+
+* bzip2.exe,                     BSD-style license
+* unzip.exe,                     BSD-style license
+* zip.exe,                       BSD-style license
+* gzip.exe,                      GPL 2 license
+* tar.exe,                       GPL 2 license
+* md5sum.exe,                    GPL 2 license
+* curl.exe,                      MIT/X-style license
+*****************************************************************************************
+If you found cM and/or OpenME useful, we will appreciate if you could support 
+this project and community by providing a link to c-mind.org/repo or cTuning.org with the note 
+"Powered by Collective Mind", joining our discussions and collaborative projects, investing
+and/or referencing some of the following publications introducing basic cM concepts:
+
+* Grigori Fursin. "Collective Mind: cleaning up the research and experimentation mess 
+in computer engineering using crowdsourcing, big data and machine learning",
+INRIA technical report 00850880, August 2013,
+http://arxiv.org/abs/1308.2410 or http://hal.inria.fr/hal-00850880
+
+* Grigori Fursin et al. "Collective Optimization: A Practical Collaborative Approach." 
+ACM Transactions on Architecture and Code Optimization (TACO), 
+December 2010, Volume 7, Number 4, pages 20-49
+
+* Grigori Fursin et al. "MILEPOST GCC: machine learning enabled self-tuning compiler."
+International Journal of Parallel Programming (IJPP), 
+June 2011, Volume 39, Issue 3, pages 296-327
+*****************************************************************************************
