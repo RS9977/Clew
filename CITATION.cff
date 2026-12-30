@@ -37,4 +37,9 @@ preferred-citation:
     - family-names: Herbordt
       given-names: Martin
   year: 2026
-  notes: "arXiv preprint"
+  doi: "10.48550/arXiv.2612.47047"
+  url: "https://arxiv.org/abs/2612.47047"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.47047"
+      description: "arXiv preprint"

@@ -13,7 +13,7 @@ Clew instead decides each flag on its own. This is possible because flag changes
 
 Clew's numbers are means of five runs. A negative value means larger code than `-Oz`.
 
-This repository holds the code, the 115 GCC 14 flags Clew selects from, and our benchmark. The trained weights are on [Hugging Face](https://huggingface.co/RS9977/Clew).
+This repository holds the code, the 115 GCC 14 flags Clew selects from, and our benchmark. The trained weights are on [Hugging Face](https://huggingface.co/RS9977/Clew), and the method is described in [our paper](https://arxiv.org/abs/2612.47047).
 
 ## Install
 
@@ -66,14 +66,18 @@ The data format and the build rules are in [docs/benchmark.md](docs/benchmark.md
 
 ## Citation
 
-If you use Clew or its benchmark, please cite our paper:
+If you use Clew or its benchmark, please cite [our paper](https://arxiv.org/abs/2612.47047):
 
 ```bibtex
 @misc{sajjadinasab2026clew,
-  title  = {Clew: Using Predicted Flag Effects to Reduce Code Size},
-  author = {Sajjadinasab, Reza and Yao, Xiteng and Arora, Sanjay and Drepper, Ulrich and Herbordt, Martin},
-  year   = {2026},
-  note   = {arXiv preprint}
+  title         = {Clew: Using Predicted Flag Effects to Reduce Code Size},
+  author        = {Sajjadinasab, Reza and Yao, Xiteng and Arora, Sanjay and Drepper, Ulrich and Herbordt, Martin},
+  year          = {2026},
+  eprint        = {2612.47047},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.PL},
+  doi           = {10.48550/arXiv.2612.47047},
+  url           = {https://arxiv.org/abs/2612.47047}
 }
 ```
 

@@ -2,7 +2,7 @@ Clew
 Copyright 2026 The Clew Authors
 
 This product includes software developed for the paper
-"Clew: Using Predicted Flag Effects to Reduce Code Size" (arXiv preprint).
+"Clew: Using Predicted Flag Effects to Reduce Code Size" (arXiv:2612.47047).
 If you use Clew or its benchmark in your work, please cite this paper.
 
 The benchmark programs in data/benchmarks/ are third-party software under
