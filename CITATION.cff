@@ -5,6 +5,13 @@ type: software
 license: Apache-2.0
 version: "1.0.0"
 repository-code: "https://github.com/RS9977/Clew"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25792937"
+    description: "All versions of the code and benchmark"
+  - type: doi
+    value: "10.5281/zenodo.25792938"
+    description: "Version 1.0.0"
 authors:
   - family-names: Sajjadinasab
     given-names: Reza

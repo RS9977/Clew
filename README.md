@@ -81,6 +81,8 @@ If you use Clew or its benchmark, please cite [our paper](https://arxiv.org/abs/
 }
 ```
 
+The code and benchmark are also archived on Zenodo, under [10.5281/zenodo.25792937](https://doi.org/10.5281/zenodo.25792937).
+
 ## License
 
 The code and weights are under the [Apache License 2.0](LICENSE). The benchmark programs keep their own licenses, and some restrict commercial use. See [THIRD_PARTY.md](THIRD_PARTY.md) before you redistribute them.
