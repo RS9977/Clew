@@ -13,7 +13,7 @@ Clew instead decides each flag on its own. This is possible because flag changes
 
 Clew's numbers are means of five runs. A negative value means larger code than `-Oz`.
 
-This repository holds the code, the 115 GCC 14 flags Clew selects from, and our benchmark. The trained weights are on [Hugging Face](https://huggingface.co/RS9977/Clew), and the method is described in [our paper](https://arxiv.org/abs/2612.47047).
+This repository holds the code, the 115 GCC 14 flags Clew selects from, and our benchmark. The [trained weights](https://huggingface.co/RS9977/Clew) and the [benchmark measurements](https://huggingface.co/datasets/RS9977/clew-benchmark) are on Hugging Face, and the method is described in [our paper](https://arxiv.org/abs/2612.47047).
 
 ## Install
 
@@ -56,7 +56,7 @@ If you need only the first configuration, `--first-only` skips the rest and is f
 
 ## Benchmark
 
-The benchmark has 91 C programs from the LLVM test suite, cBench and MiBench, with 2,000 measured configurations each. Four of the programs need source files that we are not allowed to redistribute, so this command downloads them from public repositories:
+The benchmark has 91 C programs from the LLVM test suite, cBench and MiBench, with 2,000 measured configurations each. To use only the measurements, load them from [Hugging Face](https://huggingface.co/datasets/RS9977/clew-benchmark). Four of the programs need source files that we are not allowed to redistribute, so this command downloads them from public repositories:
 
 ```bash
 python scripts/download_benchmark_files.py

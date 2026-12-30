@@ -12,6 +12,8 @@
 
 ## Measurements
 
+The same measurements are on [Hugging Face](https://huggingface.co/datasets/RS9977/clew-benchmark) as a table with one row per configuration, which you can browse online or load with `datasets`. This section describes the file in this repository.
+
 Load `flagpool_gcc14.npz` with `np.load(path, allow_pickle=False)`. Its main arrays are:
 
 | Array | Content |
